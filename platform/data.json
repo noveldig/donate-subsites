@@ -5,6 +5,39 @@
     "footer": "Powered by 透明捐助 · 平台工具专区",
     "items": [
         {
+            "title": "轻松筹Pre-IPO最新估值18.2亿元，大病众筹平台累计融资5.87亿人民币",
+            "summary": "亿欧数据显示北京轻松筹网络科技有限公司处于Pre-IPO阶段，估值18.2亿元，人员规模150人。自2014年成立以来完成6轮融资，累计融资5.87亿元人民币，投资方包括中金资本、同道资本、德同资本、腾讯、IDG资本等。平台聚焦公众健康保障，业务覆盖大病救助、轻松互助、梦想众筹、农产品众筹。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E8%BD%BB%E6%9D%BE%E7%AD%B9pre-ipo%E6%9C%80%E6%96%B0%E4%BC%B0%E5%80%BC18-2%E4%BA%BF%E5%85%83-%E5%A4%A7%E7%97%85%E4%BC%97%E7%AD%B9%E5%B9%B3%E5%8F%B0%E7%B4%AF%E8%AE%A1%E8%9E%8D%E8%B5%845-87%E4%BA%BF%E4%BA%BA%E6%B0%91%E5%B8%81",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "GoFundMe Giving Tuesday 2026单日筹款7835万美元，非营利占比超80%，捐赠人数同比增11%",
+            "summary": "GoFundMe官方战报：2026年12月1日Giving Tuesday当天社区为非营利与个人筹集7835万美元，非营利占80%以上。捐赠非营利的个人数同比增长11%，平均单笔$150，GoFundMe Pro配捐金额同比增53%。平台7月2025-6月2026年度非营利捐赠人数同比增近10%，发布Kindness Gap报告指出参与意愿未降仅缺行动机会。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/gofundme-giving-tuesday-2026%E5%8D%95%E6%97%A5%E7%AD%B9%E6%AC%BE7835%E4%B8%87%E7%BE%8E%E5%85%83-%E9%9D%9E%E8%90%A5%E5%88%A9%E5%8D%A0%E6%AF%94%E8%B6%8580-%E6%8D%90%E8%B5%A0%E4%BA%BA%E6%95%B0%E5%90%8C%E6%AF%94%E5%A2%9E11",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "Cresora Commerce推出Mission Commerce：AI驱动筹款商务平台，首个客户The Orange Guy 5周处理4100单$26万",
+            "summary": "AI-first商业基础设施公司Cresora Commerce(2026年成立)发布Mission Commerce，整合支付、对账、活动管理、支持者互动于一体，支持产品型筹款、多支付方式、复杂财务流程。首客The Orange Guy(1984年起助学校\/团队卖水果筹款)接入后5周处理4100+订单、$260k+ GMV、80+组织、1000+销售者，销售额同比增15%。平台面向学校、运动队、非营利、社区群体，兼容传统捐赠与产品销售模式。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/cresora-commerce%E6%8E%A8%E5%87%BAmission-commerce-ai%E9%A9%B1%E5%8A%A8%E7%AD%B9%E6%AC%BE%E5%95%86%E5%8A%A1%E5%B9%B3%E5%8F%B0-%E9%A6%96%E4%B8%AA%E5%AE%A2%E6%88%B7the-orange-guy-5%E5%91%A8%E5%A4%84%E7%90%864100%E5%8D%95-26%E4%B8%87",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
             "title": "PayPal\/Venmo Giving Tuesday 配捐超350万美元：美国200万美元配捐8小时内认领完毕",
             "summary": "PayPal将美国配捐由100万翻倍至200万美元，开放8小时内即被认领，超1.6万笔捐赠流向6600+家非营利组织；Venmo向GoFundMe.org Essential Fund配捐50万美元，支持突发困难家庭一次性紧急现金补助；PayPal英国站配捐持续至用尽。Giving Fund目录覆盖170万慈善组织，2025年分拨10亿美元。",
             "url": "http:\/\/127.0.0.1:8899\/campaign\/paypal-venmo-giving-tuesday-%E9%85%8D%E6%8D%90%E8%B6%85350%E4%B8%87%E7%BE%8E%E5%85%83-%E7%BE%8E%E5%9B%BD200%E4%B8%87%E7%BE%8E%E5%85%83%E9%85%8D%E6%8D%908%E5%B0%8F%E6%97%B6%E5%86%85%E8%AE%A4%E9%A2%86%E5%AE%8C%E6%AF%95",
@@ -12,7 +45,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-04",
             "paypal": ""
         },
         {
@@ -34,7 +67,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-04",
             "paypal": ""
         },
         {
