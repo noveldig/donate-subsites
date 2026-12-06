@@ -5,6 +5,28 @@
     "footer": "Powered by 透明捐助 · 创作者赞助专区",
     "items": [
         {
+            "title": "Patreon联手Cloudflare在网络层拦截AI训练爬虫，保护创作者原创内容不被未授权抓取",
+            "summary": "Patreon与Cloudflare合作部署AI Crawl Control，在网络网关层面识别并阻断AI训练爬虫，搜索引擎爬虫正常放行。试运行阶段AI爬虫周请求从数千次降至近零。此举解决robots.txt被无视、免费公开内容易被批量爬取训练AI的痛点，保护创作者图文\/音视频不被外部AI厂商未授权抓取训练。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/patreon%E8%81%94%E6%89%8Bcloudflare%E5%9C%A8%E7%BD%91%E7%BB%9C%E5%B1%82%E6%8B%A6%E6%88%AAai%E8%AE%AD%E7%BB%83%E7%88%AC%E8%99%AB-%E4%BF%9D%E6%8A%A4%E5%88%9B%E4%BD%9C%E8%80%85%E5%8E%9F%E5%88%9B%E5%86%85%E5%AE%B9%E4%B8%8D%E8%A2%AB%E6%9C%AA%E6%8E%88%E6%9D%83%E6%8A%93%E5%8F%96",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "Patreon强制全面切换订阅制月付导致创作者账单异常，部分创作者被双倍收费",
+            "summary": "Patreon强制所有创作者从按作品计费迁移至月度订阅制，自动化迁移过程出现bug导致部分创作者档位价格被系统翻倍（$1→$2、$3→$6、$10→$20）。创作者Waywardmutt披露虽已反馈但修复需下月生效，建议赞助者在网页端设置Monthly Limit避免被多扣款。此前Patreon已于11月1日截止过渡期、7月6日强制合并创作者\/粉丝双身份。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/patreon%E5%BC%BA%E5%88%B6%E5%85%A8%E9%9D%A2%E5%88%87%E6%8D%A2%E8%AE%A2%E9%98%85%E5%88%B6%E6%9C%88%E4%BB%98%E5%AF%BC%E8%87%B4%E5%88%9B%E4%BD%9C%E8%80%85%E8%B4%A6%E5%8D%95%E5%BC%82%E5%B8%B8-%E9%83%A8%E5%88%86%E5%88%9B%E4%BD%9C%E8%80%85%E8%A2%AB%E5%8F%8C%E5%80%8D%E6%94%B6%E8%B4%B9",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
             "title": "Substack 推出 Podcast 动态赞助工具，首批创作者已进入早鸟名单",
             "summary": "Substack 宣布为其托管播客推出动态广告插入（Dynamic Sponsorships）功能，创作者可在不重剪剧集的情况下对整份目录库更新赞助口播；平台同时引入第三方赞助市场、设置单集广告上限与可接受的赞助类型限制，并已获得 IAB Tech Lab 认证下载量统计；订阅会员可享无广告版本，但具体分成比例与上线日期尚未公布。",
             "url": "http:\/\/127.0.0.1:8899\/campaign\/substack-%E6%8E%A8%E5%87%BA-podcast-%E5%8A%A8%E6%80%81%E8%B5%9E%E5%8A%A9%E5%B7%A5%E5%85%B7-%E9%A6%96%E6%89%B9%E5%88%9B%E4%BD%9C%E8%80%85%E5%B7%B2%E8%BF%9B%E5%85%A5%E6%97%A9%E9%B8%9F%E5%90%8D%E5%8D%95",
