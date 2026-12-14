@@ -89,7 +89,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -320,7 +320,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -452,7 +452,7 @@
             "goal": 7500,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-11-30",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -463,7 +463,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -507,7 +507,7 @@
             "goal": 140000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -573,7 +573,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -672,7 +672,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-03",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -903,7 +903,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -1112,7 +1112,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1189,7 +1189,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1222,7 +1222,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1255,7 +1255,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-11-16",
+            "latest": "2026-12-12",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
