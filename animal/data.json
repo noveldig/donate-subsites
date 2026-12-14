@@ -5,6 +5,61 @@
     "footer": "Powered by 透明捐助 · 动物保护专区",
     "items": [
         {
+            "title": "Duo Duo Project发起Fix the Future筹款：目标6万美元为中国12家救助站开展流浪犬猫绝育",
+            "summary": "Duo Duo Project发起Fix the Future活动，目标募集6万美元，为全中国12家动物救助站建立和扩展绝育项目（每站分配5,000美元）。策略为双管齐下：通过教育改变观念减少狗猫肉需求，通过绝育减少易被偷捕贩卖的流浪动物供给，从源头阻断狗猫肉贸易。组织方称每只被绝育的动物可 Prevent 数以万计的后代沦为受害者。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/duo-duo-project%E5%8F%91%E8%B5%B7fix-the-future%E7%AD%B9%E6%AC%BE-%E7%9B%AE%E6%A0%876%E4%B8%87%E7%BE%8E%E5%85%83%E4%B8%BA%E4%B8%AD%E5%9B%BD12%E5%AE%B6%E6%95%91%E5%8A%A9%E7%AB%99%E5%BC%80%E5%B1%95%E6%B5%81%E6%B5%AA%E7%8A%AC%E7%8C%AB%E7%BB%9D%E8%82%B2",
+            "raised": 0,
+            "goal": 5000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "魚中魚第11届公益募糧「一心一意 浪愛永恆」启动：门市认捐+社群响应，物资全数捐三家动保协会",
+            "summary": "魚中魚寵物水族12月3日至1月3日举办第11届公益募糧活动，主题「一心一意 浪愛永恆」，透过门市爱心认捐（每组NT$399）与线上社群响应（FB贴文留言标注好友分享毛孩照片）为流浪犬猫筹粮，所募物资全数捐赠台灣流浪貓狗關懷協會、台灣幸福狗流浪中途協會及台灣動物保護協進會。认捐满万元加赠保温杯与感谢状，单笔消费满1,688元赠浪浪主题桌历\/挂历。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E9%AD%9A%E4%B8%AD%E9%AD%9A%E7%AC%AC11%E5%B1%8A%E5%85%AC%E7%9B%8A%E5%8B%9F%E7%B3%A7-%E4%B8%80%E5%BF%83%E4%B8%80%E6%84%8F-%E6%B5%AA%E6%84%9B%E6%B0%B8%E6%81%86-%E5%90%AF%E5%8A%A8-%E9%97%A8%E5%B8%82%E8%AE%A4%E6%8D%90-%E7%A4%BE%E7%BE%A4%E5%93%8D%E5%BA%94-%E7%89%A9%E8%B5%84%E5%85%A8%E6%95%B0%E6%8D%90%E4%B8%89%E5%AE%B6%E5%8A%A8%E4%BF%9D%E5%8D%8F%E4%BC%9A",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "The Rescue Hotel Big Give Christmas Challenge战报：Second Chance Doubled活动为卡迪夫犬舍募得£10,165兽医护理金",
+            "summary": "The Rescue Hotel公布Second Chance, Doubled活动战报：在Big Give Christmas Challenge匹配周中为卡迪夫犬舍（Cardiff Dogs Home）兽医护理募得£10,165，Gift Aid将进一步抬升总额。善款将用于帮助送入犬舍的狗获得兽医照护并寻领养。活动影片由救助犬Winnie、Helga、Dave出演，卡迪夫万豪酒店协助打造Rescue Hotel主题圣诞老人洞窟。此前12月1日发起时承诺目标£5,000、志在解锁£20,000匹配池。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/DI-20261214-004",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "eur",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "Staffordshire Wildlife Trust冬季募捐追加£2,000配捐：12月8-20日每英镑翻倍支持松貂回归",
+            "summary": "Staffordshire Wildlife Trust宣布冬季募捐第二波配捐：由志愿者主导的Lichfield Local Wildlife Group承诺追加£2,000匹配资金，12月8日至20日期间每1英镑捐款获1:1配捐，支持英国最稀有林地哺乳动物之一松貂回归斯塔福德郡的物种恢复项目，目标至少募得£20,000。物种恢复官称松貂回归有助于林地再生、改善整体野生动物栖息地。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/staffordshire-wildlife-trust%E5%86%AC%E5%AD%A3%E5%8B%9F%E6%8D%90%E8%BF%BD%E5%8A%A0-2-000%E9%85%8D%E6%8D%90-12%E6%9C%888-20%E6%97%A5%E6%AF%8F%E8%8B%B1%E9%95%91%E7%BF%BB%E5%80%8D%E6%94%AF%E6%8C%81%E6%9D%BE%E8%B2%82%E5%9B%9E%E5%BD%92",
+            "raised": 0,
+            "goal": 2000,
+            "currency": "eur",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "International Animal Rescue推出圣诞Miracle Bear Appeal：被囚十余年棕熊Bruno与Bella迎庇护所首个圣诞节",
+            "summary": "International Animal Rescue（IAR）推出圣诞奇迹熊募捐（Miracle Bear Appeal），为从埃里温附近一家餐馆的荒芜水泥笼中救出的棕熊Bruno与Bella筹集康复资金——两熊被用作招揽顾客和繁殖被囚十余年后，将在庇护所度过首个铺着软稻草的圣诞节。IAR总裁Alan Knight OBE四年后重返旧救助理场发现Bruno仍在同一水泥笼中踱步。兽医怀疑Bella可能怀孕，IAR与亚美尼亚合作伙伴基金会持续开展救援。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/international-animal-rescue%E6%8E%A8%E5%87%BA%E5%9C%A3%E8%AF%9Emiracle-bear-appeal-%E8%A2%AB%E5%9B%9A%E5%8D%81%E4%BD%99%E5%B9%B4%E6%A3%95%E7%86%8Abruno%E4%B8%8Ebella%E8%BF%8E%E5%BA%87%E6%8A%A4%E6%89%80%E9%A6%96%E4%B8%AA%E5%9C%A3%E8%AF%9E%E8%8A%82",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
             "title": "加拿大奥肯那根人道协会发起30万加币“天使爱动物”筹款，三位匿名捐赠者提供15万匹配资金",
             "summary": "Okanagan Humane Society启动“Angels for Animals”筹款活动，目标30万加币应对动物救援需求激增。三位匿名捐赠者联合提供15万加币匹配资金，捐款可翻倍。筹款用于流浪动物救助、医疗、粮食等服务。",
             "url": "http:\/\/127.0.0.1:8899\/campaign\/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A5%A5%E8%82%AF%E9%82%A3%E6%A0%B9%E4%BA%BA%E9%81%93%E5%8D%8F%E4%BC%9A%E5%8F%91%E8%B5%B730%E4%B8%87%E5%8A%A0%E5%B8%81-%E5%A4%A9%E4%BD%BF%E7%88%B1%E5%8A%A8%E7%89%A9-%E7%AD%B9%E6%AC%BE-%E4%B8%89%E4%BD%8D%E5%8C%BF%E5%90%8D%E6%8D%90%E8%B5%A0%E8%80%85%E6%8F%90%E4%BE%9B15%E4%B8%87%E5%8C%B9%E9%85%8D%E8%B5%84%E9%87%91",
@@ -56,7 +111,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -133,7 +188,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-04",
+            "latest": "2026-12-11",
             "paypal": ""
         },
         {
@@ -155,7 +210,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-02",
+            "latest": "2026-12-11",
             "paypal": ""
         },
         {
@@ -166,7 +221,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -177,7 +232,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-02",
+            "latest": "2026-12-11",
             "paypal": ""
         },
         {
@@ -188,7 +243,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-02",
+            "latest": "2026-12-11",
             "paypal": ""
         },
         {
@@ -397,7 +452,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -408,7 +463,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -419,7 +474,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -485,7 +540,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -518,7 +573,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -529,7 +584,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -628,7 +683,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -639,7 +694,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -661,7 +716,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -683,7 +738,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -705,7 +760,7 @@
             "goal": 3000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -738,7 +793,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-04",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -749,7 +804,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -782,7 +837,7 @@
             "goal": 36000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -826,7 +881,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -837,7 +892,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -859,7 +914,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -914,7 +969,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -958,7 +1013,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-11-28",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -1068,7 +1123,7 @@
             "goal": 30000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -1123,7 +1178,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -1145,7 +1200,7 @@
             "goal": 29000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -1156,7 +1211,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": ""
         },
         {
@@ -1442,7 +1497,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-10-01",
+            "latest": "2026-12-12",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
