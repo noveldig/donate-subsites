@@ -5,6 +5,72 @@
     "footer": "Powered by 透明捐助 · 动物保护专区",
     "items": [
         {
+            "title": "一起为毛孩子撒粮——流浪动物救助计划",
+            "summary": "筹集101.8万元助力流浪动物救助站，支持218896位捐助者。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E4%B8%80%E8%B5%B7%E4%B8%BA%E6%AF%9B%E5%AD%A9%E5%AD%90%E6%92%92%E7%B2%AE-%E6%B5%81%E6%B5%AA%E5%8A%A8%E7%89%A9%E6%95%91%E5%8A%A9%E8%AE%A1%E5%88%92",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "Network for Animals 最新_campaign：Hope fighting to eat after tetanus",
+            "summary": "NF A呼吸希望狗获得食物治疗，直面tetanus锁喉问题。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/network-for-animals-%E6%9C%80%E6%96%B0-campaign-hope-fighting-to-eat-after-tetanus",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "汪汪的醫療守護作戰計畫(金汪汪流浪動物家園)",
+            "summary": "嘖嘖众筹,目标募集60万元医疗基金(已筹NT$141,700、141%),覆盖三芝园区500多只老弱犬;募资期2026\/12\/16-12\/25。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E6%B1%AA%E6%B1%AA%E7%9A%84%E9%86%AB%E7%99%82%E5%AE%88%E8%AD%B7%E4%BD%9C%E6%88%B0%E8%A8%88%E7%95%AB-%E9%87%91%E6%B1%AA%E6%B1%AA%E6%B5%81%E6%B5%AA%E5%8B%95%E7%89%A9%E5%AE%B6%E5%9C%92",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "“浪浪喵日记”公益趣味拍卖亮相苏州湾",
+            "summary": "BFM艺术马拉松2026年度主题,34名艺术家32件作品,拍卖所得50%捐赠苏州小动物保护协会;展览至2027-03-21。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E6%B5%AA%E6%B5%AA%E5%96%B5%E6%97%A5%E8%AE%B0-%E5%85%AC%E7%9B%8A%E8%B6%A3%E5%91%B3%E6%8B%8D%E5%8D%96%E4%BA%AE%E7%9B%B8%E8%8B%8F%E5%B7%9E%E6%B9%BE",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "2026-12-30",
+            "paypal": ""
+        },
+        {
+            "title": "防虐动协发动圣诞筹款 吁公众解囊救浪浪(SPCAKK)",
+            "summary": "亚庇防止虐待动物协会圣诞爱心捐款;收容所照顾220狗80猫,月开销约9万令吉;Sinaran Ais公司再捐5万令吉。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E9%98%B2%E8%99%90%E5%8A%A8%E5%8D%8F%E5%8F%91%E5%8A%A8%E5%9C%A3%E8%AF%9E%E7%AD%B9%E6%AC%BE-%E5%90%81%E5%85%AC%E4%BC%97%E8%A7%A3%E5%9B%8A%E6%95%91%E6%B5%AA%E6%B5%AA-spcakk",
+            "raised": 0,
+            "goal": 10000,
+            "currency": "usd",
+            "tiers": "[10,25,50,100]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "雷霆游戏《奥比岛》公益礼包筹善款21.17万元助流浪动物",
+            "summary": "《奥比岛:梦想国度》携手首都爱护动物协会,游戏内公益礼包利润捐流浪动物救助,筹得善款21.17万元,落地京沪穗深四地救助基地。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F-%E5%A5%A5%E6%AF%94%E5%B2%9B-%E5%85%AC%E7%9B%8A%E7%A4%BC%E5%8C%85%E7%AD%B9%E5%96%84%E6%AC%BE21-17%E4%B8%87%E5%85%83%E5%8A%A9%E6%B5%81%E6%B5%AA%E5%8A%A8%E7%89%A9",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "2026-12-30",
+            "paypal": ""
+        },
+        {
             "title": "Fubon Angels應援陣容添萌將 6女孩攜浪浪推出公益桌曆",
             "summary": "Fubon Angels六位成员携手财团法人流浪动物之家基金会推出2027《浪a家幸福》公益桌曆，即日起捐款满899元即赠一份。基金会贡寮保育场已使用近40年，部分设施锈蚀破损，自2025年起分五区整修，第一区已完工，其余四区因经费不足一度停摆。",
             "url": "http:\/\/127.0.0.1:8899\/campaign\/fubon-angels%E6%87%89%E6%8F%B4%E9%99%A3%E5%AE%B9%E6%B7%BB%E8%90%8C%E5%B0%87-6%E5%A5%B3%E5%AD%A9%E6%94%9C%E6%B5%AA%E6%B5%AA%E6%8E%A8%E5%87%BA%E5%85%AC%E7%9B%8A%E6%A1%8C%E6%9B%86",
@@ -12,7 +78,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -34,7 +100,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -122,7 +188,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-21",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -133,7 +199,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-21",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -155,7 +221,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-19",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -166,7 +232,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-28",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -177,7 +243,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-28",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -188,7 +254,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-28",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -199,7 +265,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-18",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -408,7 +474,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-28",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -430,7 +496,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-28",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -452,7 +518,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-28",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
@@ -463,7 +529,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-28",
+            "latest": "2026-12-30",
             "paypal": ""
         },
         {
@@ -1013,7 +1079,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-12",
+            "latest": "2026-12-29",
             "paypal": ""
         },
         {
