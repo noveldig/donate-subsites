@@ -5,6 +5,72 @@
     "footer": "Powered by 透明捐助 · 医疗援助专区",
     "items": [
         {
+            "title": "那些帮患者筹款的人｜穿梭在病房里的人（水滴筹线下筹款顾问调查）",
+            "summary": "澎湃调查水滴筹线下筹款顾问生态：顾问在医院'扫楼'帮患者发起筹款，两年经手近千个项目、筹款近千万元；截至2026年9月底约5.03亿捐助者向389万名患者累计捐款757亿元；2026年8月15日起新项目服务费由6%上调至8%（单项目上限8000元，另付0.6%支付通道费）。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E9%82%A3%E4%BA%9B%E5%B8%AE%E6%82%A3%E8%80%85%E7%AD%B9%E6%AC%BE%E7%9A%84%E4%BA%BA-%E7%A9%BF%E6%A2%AD%E5%9C%A8%E7%97%85%E6%88%BF%E9%87%8C%E7%9A%84%E4%BA%BA-%E6%B0%B4%E6%BB%B4%E7%AD%B9%E7%BA%BF%E4%B8%8B%E7%AD%B9%E6%AC%BE%E9%A1%BE%E9%97%AE%E8%B0%83%E6%9F%A5",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "1元塑料凳藏大病筹款黑链！最高抽成85%，10万善款患者仅拿1.6万",
+            "summary": "媒体调查大病筹款灰色产业链：街头'一元购''免费领'摊位诱导老年人群发筹款链接，推广方开价84%-85%抽成；正规平台侧水滴筹2026年前三季度筹款分部收入1.89亿元、营业亏损1.06亿元，其AI筹款助手已服务超17万名筹款用户，爱心首页曾帮助24万户大病家庭增筹约2.9亿元。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/1%E5%85%83%E5%A1%91%E6%96%99%E5%87%B3%E8%97%8F%E5%A4%A7%E7%97%85%E7%AD%B9%E6%AC%BE%E9%BB%91%E9%93%BE-%E6%9C%80%E9%AB%98%E6%8A%BD%E6%88%9085-10%E4%B8%87%E5%96%84%E6%AC%BE%E6%82%A3%E8%80%85%E4%BB%85%E6%8B%BF1-6%E4%B8%87",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "专盯老年人下手，广东、浙江等地街头'一元购'藏套路，手机被莫名群发筹款链接",
+            "summary": "顶端新闻评论：大病筹款灰黑产借'一元购'摊位透支救命善意，有人半分钟被群发181名好友筹款链接；呼吁监管部门打通线上线下执法链条，对虚假筹款、恶意抽成团伙专项排查，并完善大病救助兜底体系。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E4%B8%93%E7%9B%AF%E8%80%81%E5%B9%B4%E4%BA%BA%E4%B8%8B%E6%89%8B-%E5%B9%BF%E4%B8%9C-%E6%B5%99%E6%B1%9F%E7%AD%89%E5%9C%B0%E8%A1%97%E5%A4%B4-%E4%B8%80%E5%85%83%E8%B4%AD-%E8%97%8F%E5%A5%97%E8%B7%AF-%E6%89%8B%E6%9C%BA%E8%A2%AB%E8%8E%AB%E5%90%8D%E7%BE%A4%E5%8F%91%E7%AD%B9%E6%AC%BE%E9%93%BE%E6%8E%A5",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "2026年大病筹款地推高额抽成善款事件",
+            "summary": "百度百科词条（持续更新）：央视曝光广东、福建等地红马甲'志愿者'以一元购为幌子诱导转发筹款链接，推广团队开价84%-85%抽成，筹款10万元患者仅到手1.5万-1.6万元；2024年9月施行的《个人求助网络服务平台管理办法》明确要求平台防范此类抽成行为。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/2026%E5%B9%B4%E5%A4%A7%E7%97%85%E7%AD%B9%E6%AC%BE%E5%9C%B0%E6%8E%A8%E9%AB%98%E9%A2%9D%E6%8A%BD%E6%88%90%E5%96%84%E6%AC%BE%E4%BA%8B%E4%BB%B6",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "用'一元购'推广网络众筹？平台不能沉默",
+            "summary": "中工网评论：若患者实际需要10万元治疗费，在高抽成下或要向社会筹集60多万元；涉事链接多来自水滴筹、轻松筹等平台，平台客服虽否认合作，但作为利益关联方不能'睁只眼闭只眼'，公安部门或有必要介入调查。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E7%94%A8-%E4%B8%80%E5%85%83%E8%B4%AD-%E6%8E%A8%E5%B9%BF%E7%BD%91%E7%BB%9C%E4%BC%97%E7%AD%B9-%E5%B9%B3%E5%8F%B0%E4%B8%8D%E8%83%BD%E6%B2%89%E9%BB%98",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "莫让'众筹'变'众愁'",
+            "summary": "宜春刘女士在'暖心惠民'平台为孩子筹得19172元，提现被扣8%服务费1533.76元、通道费115.03元，实际到账17523.21元；评论追问收费透明度、流量分配公平性与监管到位问题，呼吁大病众筹与民政救助衔接。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E8%8E%AB%E8%AE%A9-%E4%BC%97%E7%AD%B9-%E5%8F%98-%E4%BC%97%E6%84%81",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
             "title": "给福建小白一个希望——集结八方爱心助小白战胜病魔",
             "summary": "福建省助困公益协会为白血病儿童提供治疗支持，累计募集社会善款9205万元，直接帮助955名困境患儿。",
             "url": "http:\/\/127.0.0.1:8899\/campaign\/%E7%BB%99%E7%A6%8F%E5%BB%BA%E5%B0%8F%E7%99%BD%E4%B8%80%E4%B8%AA%E5%B8%8C%E6%9C%9B-%E9%9B%86%E7%BB%93%E5%85%AB%E6%96%B9%E7%88%B1%E5%BF%83%E5%8A%A9%E5%B0%8F%E7%99%BD%E6%88%98%E8%83%9C%E7%97%85%E9%AD%94",
@@ -1783,7 +1849,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1816,7 +1882,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1838,7 +1904,7 @@
             "goal": 740000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1882,7 +1948,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1893,7 +1959,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1904,7 +1970,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1915,7 +1981,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1926,7 +1992,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1959,7 +2025,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1970,7 +2036,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1992,7 +2058,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2003,7 +2069,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2058,7 +2124,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2069,7 +2135,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2080,7 +2146,7 @@
             "goal": 1000000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2091,7 +2157,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2102,7 +2168,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2113,7 +2179,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2124,7 +2190,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2135,7 +2201,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2146,7 +2212,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2157,7 +2223,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2179,7 +2245,7 @@
             "goal": 10000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -2190,7 +2256,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         }
     ],
