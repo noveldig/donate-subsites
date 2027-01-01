@@ -5,6 +5,39 @@
     "footer": "Powered by 透明捐助 · 动物保护专区",
     "items": [
         {
+            "title": "'五二九'的重量：铜陵流浪动物救助中心入驻腾讯公益",
+            "summary": "五二九流浪动物救助中心多年救助数百只流浪动物，2026年9月与铜陵市慈善总会达成合作、入驻腾讯公益平台，线上善意有了汇聚渠道；基地负责人呼吁更多人在线上参与救助、关注流浪生命。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E4%BA%94%E4%BA%8C%E4%B9%9D-%E7%9A%84%E9%87%8D%E9%87%8F-%E9%93%9C%E9%99%B5%E6%B5%81%E6%B5%AA%E5%8A%A8%E7%89%A9%E6%95%91%E5%8A%A9%E4%B8%AD%E5%BF%83%E5%85%A5%E9%A9%BB%E8%85%BE%E8%AE%AF%E5%85%AC%E7%9B%8A",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "霍林郭勒：热心市民为近70只流浪狗筑起冬日暖窝",
+            "summary": "市民王斌六年收留近70只流浪狗，入冬后志愿者与热心市民陆续送来棉被、粮食等物资；当地媒体倡议更多人参与文明养犬、善待生灵的爱心接力，帮助'毛孩子'温暖过冬。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E9%9C%8D%E6%9E%97%E9%83%AD%E5%8B%92-%E7%83%AD%E5%BF%83%E5%B8%82%E6%B0%91%E4%B8%BA%E8%BF%9170%E5%8F%AA%E6%B5%81%E6%B5%AA%E7%8B%97%E7%AD%91%E8%B5%B7%E5%86%AC%E6%97%A5%E6%9A%96%E7%AA%9D",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
+            "title": "浪愛存在：狗园每月捐粮方案与配送机制说明",
+            "summary": "台湾动保团体'浪愛存在'说明线上捐粮机制：每包认捐金额300元起，可备注支持犬粮或猫粮，募集粮食每月统一配送至合作照护单位；支持者可按能力选择一次性或持续参与。",
+            "url": "http:\/\/127.0.0.1:8899\/campaign\/%E6%B5%AA%E6%84%9B%E5%AD%98%E5%9C%A8-%E7%8B%97%E5%9B%AD%E6%AF%8F%E6%9C%88%E6%8D%90%E7%B2%AE%E6%96%B9%E6%A1%88%E4%B8%8E%E9%85%8D%E9%80%81%E6%9C%BA%E5%88%B6%E8%AF%B4%E6%98%8E",
+            "raised": 0,
+            "goal": 100000,
+            "currency": "cny",
+            "tiers": "[20,50,100,200,500]",
+            "latest": "",
+            "paypal": ""
+        },
+        {
             "title": "一起为毛孩子撒粮——流浪动物救助计划",
             "summary": "筹集101.8万元助力流浪动物救助站，支持218896位捐助者。",
             "url": "http:\/\/127.0.0.1:8899\/campaign\/%E4%B8%80%E8%B5%B7%E4%B8%BA%E6%AF%9B%E5%AD%A9%E5%AD%90%E6%92%92%E7%B2%AE-%E6%B5%81%E6%B5%AA%E5%8A%A8%E7%89%A9%E6%95%91%E5%8A%A9%E8%AE%A1%E5%88%92",
@@ -1541,7 +1574,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1552,7 +1585,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1563,7 +1596,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1585,7 +1618,7 @@
             "goal": 5000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1596,7 +1629,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1607,7 +1640,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1618,7 +1651,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": ""
         },
         {
@@ -1640,7 +1673,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1651,7 +1684,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1673,7 +1706,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1684,7 +1717,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1706,7 +1739,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1717,7 +1750,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1728,7 +1761,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1739,7 +1772,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1761,7 +1794,7 @@
             "goal": 300000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1772,7 +1805,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1794,7 +1827,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1805,7 +1838,7 @@
             "goal": 100000,
             "currency": "cny",
             "tiers": "[20,50,100,200,500]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1838,7 +1871,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1849,7 +1882,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1871,7 +1904,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1882,7 +1915,7 @@
             "goal": 25000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1893,7 +1926,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1904,7 +1937,7 @@
             "goal": 20000,
             "currency": "eur",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1915,7 +1948,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         },
         {
@@ -1926,7 +1959,7 @@
             "goal": 10000,
             "currency": "usd",
             "tiers": "[10,25,50,100]",
-            "latest": "2026-12-23",
+            "latest": "2026-12-31",
             "paypal": "https:\/\/paypal.me\/temuseller"
         }
     ],
